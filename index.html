@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор мини-кроссвордов</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Генератор мини-кроссвордов</h1>
+        </header>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="size">Размер сетки:</label>
+                <select id="size">
+                    <option value="5">5x5</option>
+                    <option value="6" selected>6x6</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="blackCells">Черные клетки:</label>
+                <select id="blackCells">
+                    <option value="none">Нет</option>
+                    <option value="few">Немного</option>
+                    <option value="medium">Среднее количество</option>
+                    <option value="many">Много</option>
+                </select>
+            </div>
+
+            <button id="generateBtn">Сгенерировать кроссворд</button>
+            <button id="solveBtn">Показать решение</button>
+        </div>
+
+        <div class="crossword-container">
+            <div class="crossword-grid" id="grid"></div>
+            
+            <div class="clues">
+                <div class="clues-section">
+                    <h3>По горизонтали:</h3>
+                    <div id="acrossClues"></div>
+                </div>
+                <div class="clues-section">
+                    <h3>По вертикали:</h3>
+                    <div id="downClues"></div>
+                </div>
+            </div>
+        </div>
+
+        <div class="solution" id="solution" style="display: none;">
+            <h3>Решение:</h3>
+            <div class="crossword-grid" id="solutionGrid"></div>
+        </div>
+    </div>
+
+    <script src="wordlist.js"></script>
+    <script src="crossword.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
